@@ -1,0 +1,20 @@
+name: flutter_posts_app
+description: "A Flutter application to fetch and display posts from a REST API using FutureBuilder and ListViewBuilder."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
